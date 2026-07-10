@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3120" viewBox="0 0 1440 3120">
+<defs>
+  <radialGradient id="halo" cx="50%" cy="40%" r="55%">
+    <stop offset="0%"  stop-color="#1a1030" stop-opacity="0.9"/>
+    <stop offset="45%" stop-color="#0a0616" stop-opacity="0.85"/>
+    <stop offset="100%" stop-color="#000000" stop-opacity="1"/>
+  </radialGradient>
+  <linearGradient id="spectrum" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%"   stop-color="#ff2d2d"/>
+    <stop offset="16%"  stop-color="#ff8c00"/>
+    <stop offset="33%"  stop-color="#ffe000"/>
+    <stop offset="50%"  stop-color="#37ff6b"/>
+    <stop offset="66%"  stop-color="#00e5ff"/>
+    <stop offset="83%"  stop-color="#4066ff"/>
+    <stop offset="100%" stop-color="#b04cff"/>
+  </linearGradient>
+  <filter id="bloom" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="26" result="b"/>
+    <feMerge><feMergeNode in="b"/><feMergeNode in="b"/></feMerge>
+  </filter>
+</defs>
+<rect width="1440" height="3120" fill="#000000"/>
+<rect width="1440" height="3120" fill="url(#halo)"/>
+<g transform="translate(228.00,756.00) scale(8.2)">
+  <g filter="url(#bloom)" opacity="0.85">
+    <line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="url(#spectrum)" stroke-width="6.4" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="url(#spectrum)" stroke-width="6.4" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="url(#spectrum)" stroke-width="6.4" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="url(#spectrum)" stroke-width="6.4" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="url(#spectrum)" stroke-width="6.4" stroke-linecap="round" />
+  </g>
+  <line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="url(#spectrum)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="url(#spectrum)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="url(#spectrum)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="url(#spectrum)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="url(#spectrum)" stroke-width="5.4" stroke-linecap="round" />
+</g>
+</svg>

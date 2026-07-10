@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3120" viewBox="0 0 1440 3120">
+<defs>
+  <radialGradient id="ground" cx="50%" cy="40%" r="60%">
+    <stop offset="0%"  stop-color="#141020"/>
+    <stop offset="55%" stop-color="#0d0a15"/>
+    <stop offset="100%" stop-color="#08060e"/>
+  </radialGradient>
+  <filter id="ghost" x="-80%" y="-80%" width="260%" height="260%">
+    <feGaussianBlur stdDeviation="30"/>
+  </filter>
+  <filter id="ghost2" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="12"/>
+  </filter>
+  <radialGradient id="core" gradientUnits="userSpaceOnUse" cx="60" cy="42" r="24">
+    <stop offset="0%"   stop-color="#e2f9ec" stop-opacity="0.9"/>
+    <stop offset="40%"  stop-color="#8cd4a6" stop-opacity="0.55"/>
+    <stop offset="100%" stop-color="#4fb07e" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="ashgrad" gradientUnits="userSpaceOnUse" cx="60" cy="57" r="60">
+    <stop offset="0%"   stop-color="#b0aca3"/>
+    <stop offset="32%"  stop-color="#8b887f"/>
+    <stop offset="66%"  stop-color="#59574f"/>
+    <stop offset="100%" stop-color="#302f2a"/>
+  </radialGradient>
+</defs>
+<rect width="1440" height="3120" fill="url(#ground)"/>
+<g transform="translate(228.00,756.00) scale(8.2)">
+  <g filter="url(#ghost)" opacity="0.95">
+    <line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#4fa878" stroke-width="8.5" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#4fa878" stroke-width="8.5" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#4fa878" stroke-width="8.5" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#4fa878" stroke-width="8.5" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#4fa878" stroke-width="8.5" stroke-linecap="round" />
+  </g>
+  <g filter="url(#ghost2)" opacity="0.9">
+    <line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#63c48f" stroke-width="6.4" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#63c48f" stroke-width="6.4" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#63c48f" stroke-width="6.4" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#63c48f" stroke-width="6.4" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#63c48f" stroke-width="6.4" stroke-linecap="round" />
+  </g>
+  <circle cx="60" cy="42" r="22" fill="url(#core)"/>
+  <line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="url(#ashgrad)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="url(#ashgrad)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="url(#ashgrad)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="url(#ashgrad)" stroke-width="5.4" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="url(#ashgrad)" stroke-width="5.4" stroke-linecap="round" />
+</g>
+</svg>

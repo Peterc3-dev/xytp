@@ -93,6 +93,45 @@ antiprism = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"
 </g>
 </svg>'''
 
+# ---------------- PRISMATIC DREAM (dark refraction) ----------------
+# muted spectral chromatic-aberration fringing on the glyph, on near-black.
+# no glow orb, no bright hues — light bent through glass, dream-staircase.
+def csplit(color, ox, oy, blur, op):
+    # screen blend so dispersed hues ADD like refracted light, not muddy
+    return (f'<g transform="translate({ox},{oy})" filter="url(#b{blur})" '
+            f'opacity="{op}" style="mix-blend-mode:screen">\n{paths(color, 5.0)}\n</g>')
+
+dream = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}" viewBox="0 0 {W} {H}">
+<defs>
+  <radialGradient id="dground" cx="50%" cy="40%" r="62%">
+    <stop offset="0%"  stop-color="#131118"/>
+    <stop offset="55%" stop-color="#0b0a11"/>
+    <stop offset="100%" stop-color="#060509"/>
+  </radialGradient>
+  <filter id="b2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b4" x="-55%" y="-55%" width="210%" height="210%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="b5" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <radialGradient id="dashgrad" gradientUnits="userSpaceOnUse" cx="60" cy="57" r="60">
+    <stop offset="0%"   stop-color="#b7b3c0"/>
+    <stop offset="34%"  stop-color="#8d8a97"/>
+    <stop offset="68%"  stop-color="#59565f"/>
+    <stop offset="100%" stop-color="#2f2e34"/>
+  </radialGradient>
+</defs>
+<rect width="{W}" height="{H}" fill="url(#dground)"/>
+<g transform="translate({TX:.2f},{TY:.2f}) scale({S})">
+  {csplit("#c0446e", -3.4,  2.6,  4, 0.72)}
+  {csplit("#b05038", -2.2,  3.4,  4, 0.5)}
+  {csplit("#4fae74",  0.1,  0.4,  3, 0.6)}
+  {csplit("#22b0c0",  2.8, -1.4,  4, 0.72)}
+  {csplit("#4f6fd8",  3.8, -2.8,  4, 0.55)}
+  {csplit("#9a5fd8",  4.6, -3.8,  5, 0.42)}
+  {paths("url(#dashgrad)", 5.0)}
+</g>
+</svg>'''
+
 open("prismatic.svg","w").write(prismatic)
 open("antiprism.svg","w").write(antiprism)
-print("wrote prismatic.svg, antiprism.svg")
+open("dream.svg","w").write(dream)
+print("wrote prismatic.svg, antiprism.svg, dream.svg")

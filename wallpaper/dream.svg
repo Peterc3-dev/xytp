@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="3120" viewBox="0 0 1440 3120">
+<defs>
+  <radialGradient id="dground" cx="50%" cy="40%" r="62%">
+    <stop offset="0%"  stop-color="#131118"/>
+    <stop offset="55%" stop-color="#0b0a11"/>
+    <stop offset="100%" stop-color="#060509"/>
+  </radialGradient>
+  <filter id="b2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="b3" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3"/></filter>
+  <filter id="b4" x="-55%" y="-55%" width="210%" height="210%"><feGaussianBlur stdDeviation="4"/></filter>
+  <filter id="b5" x="-60%" y="-60%" width="220%" height="220%"><feGaussianBlur stdDeviation="5"/></filter>
+  <radialGradient id="dashgrad" gradientUnits="userSpaceOnUse" cx="60" cy="57" r="60">
+    <stop offset="0%"   stop-color="#b7b3c0"/>
+    <stop offset="34%"  stop-color="#8d8a97"/>
+    <stop offset="68%"  stop-color="#59565f"/>
+    <stop offset="100%" stop-color="#2f2e34"/>
+  </radialGradient>
+</defs>
+<rect width="1440" height="3120" fill="url(#dground)"/>
+<g transform="translate(228.00,756.00) scale(8.2)">
+  <g transform="translate(-3.4,2.6)" filter="url(#b4)" opacity="0.72" style="mix-blend-mode:screen">
+<line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#c0446e" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#c0446e" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#c0446e" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#c0446e" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#c0446e" stroke-width="5.0" stroke-linecap="round" />
+</g>
+  <g transform="translate(-2.2,3.4)" filter="url(#b4)" opacity="0.5" style="mix-blend-mode:screen">
+<line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#b05038" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#b05038" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#b05038" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#b05038" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#b05038" stroke-width="5.0" stroke-linecap="round" />
+</g>
+  <g transform="translate(0.1,0.4)" filter="url(#b3)" opacity="0.6" style="mix-blend-mode:screen">
+<line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#4fae74" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#4fae74" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#4fae74" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#4fae74" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#4fae74" stroke-width="5.0" stroke-linecap="round" />
+</g>
+  <g transform="translate(2.8,-1.4)" filter="url(#b4)" opacity="0.72" style="mix-blend-mode:screen">
+<line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#22b0c0" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#22b0c0" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#22b0c0" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#22b0c0" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#22b0c0" stroke-width="5.0" stroke-linecap="round" />
+</g>
+  <g transform="translate(3.8,-2.8)" filter="url(#b4)" opacity="0.55" style="mix-blend-mode:screen">
+<line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#4f6fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#4f6fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#4f6fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#4f6fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#4f6fd8" stroke-width="5.0" stroke-linecap="round" />
+</g>
+  <g transform="translate(4.6,-3.8)" filter="url(#b5)" opacity="0.42" style="mix-blend-mode:screen">
+<line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="#9a5fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="#9a5fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="#9a5fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="#9a5fd8" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="#9a5fd8" stroke-width="5.0" stroke-linecap="round" />
+</g>
+  <line x1="60.0" y1="17.13" x2="15.76" y2="105.6" stroke="url(#dashgrad)" stroke-width="5.0" stroke-linecap="round" />
+<line x1="60.0" y1="17.13" x2="104.24" y2="105.6" stroke="url(#dashgrad)" stroke-width="5.0" stroke-linecap="round" />
+<line x1="24.61" y1="43.67" x2="95.39" y2="43.67" stroke="url(#dashgrad)" stroke-width="5.0" stroke-linecap="round" />
+<line x1="46.73" y1="43.67" x2="28.64" y2="14.4" stroke="url(#dashgrad)" stroke-width="5.0" stroke-linecap="round" />
+<line x1="73.27" y1="43.67" x2="91.36" y2="14.4" stroke="url(#dashgrad)" stroke-width="5.0" stroke-linecap="round" />
+</g>
+</svg>

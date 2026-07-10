@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
 """Generate prismatic + anti-prismatic phone wallpapers from the xytp 'A' glyph."""
 
-W, H = 1440, 3120           # matches Galaxy S24 aspect (2.167)
-S = 8.2                     # glyph scale
+import os
+W = int(os.environ.get("WP_W", 1440))   # default = Galaxy S24 aspect (2.167)
+H = int(os.environ.get("WP_H", 3120))
+S = float(os.environ.get("WP_S", 8.2))  # glyph scale
 # glyph native center ~ (60, 60) in 120x120 viewBox
 CX = 60 * S
 CY = 60 * S

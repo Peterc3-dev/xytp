@@ -68,17 +68,12 @@ antiprism = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"
     <stop offset="55%" stop-color="#0d0a15"/>
     <stop offset="100%" stop-color="#08060e"/>
   </radialGradient>
-  <filter id="ghost" x="-80%" y="-80%" width="260%" height="260%">
-    <feGaussianBlur stdDeviation="30"/>
+  <filter id="ghost" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="15"/>
   </filter>
-  <filter id="ghost2" x="-60%" y="-60%" width="220%" height="220%">
-    <feGaussianBlur stdDeviation="12"/>
+  <filter id="ghost2" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="7"/>
   </filter>
-  <radialGradient id="core" gradientUnits="userSpaceOnUse" cx="60" cy="42" r="24">
-    <stop offset="0%"   stop-color="#e2f9ec" stop-opacity="0.9"/>
-    <stop offset="40%"  stop-color="#8cd4a6" stop-opacity="0.55"/>
-    <stop offset="100%" stop-color="#4fb07e" stop-opacity="0"/>
-  </radialGradient>
   <radialGradient id="ashgrad" gradientUnits="userSpaceOnUse" cx="60" cy="57" r="60">
     <stop offset="0%"   stop-color="#b0aca3"/>
     <stop offset="32%"  stop-color="#8b887f"/>
@@ -88,13 +83,12 @@ antiprism = f'''<svg xmlns="http://www.w3.org/2000/svg" width="{W}" height="{H}"
 </defs>
 <rect width="{W}" height="{H}" fill="url(#ground)"/>
 <g transform="translate({TX:.2f},{TY:.2f}) scale({S})">
-  <g filter="url(#ghost)" opacity="0.95">
-    {paths("#4fa878", 8.5)}
+  <g filter="url(#ghost)" opacity="0.5">
+    {paths("#4fa878", 7.0)}
   </g>
-  <g filter="url(#ghost2)" opacity="0.9">
-    {paths("#63c48f", 6.4)}
+  <g filter="url(#ghost2)" opacity="0.6">
+    {paths("#63c48f", 6.0)}
   </g>
-  <circle cx="60" cy="42" r="22" fill="url(#core)"/>
   {paths("url(#ashgrad)", 5.4)}
 </g>
 </svg>'''
